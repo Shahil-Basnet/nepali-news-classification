@@ -1,0 +1,8 @@
+.venv
+/docs
+.ipynb_checkpoints
+.virtual_documents
+.vscode
+dataset/nepali_news_dataset.csv
+dataset/train.parquet
+dataset/train.parquet
