@@ -5,3 +5,4 @@
 dataset/
 dataset/nepali_news_dataset.csv
 dataset/train.parquet
+docs/
